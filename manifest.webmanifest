@@ -1,0 +1,10 @@
+{
+  "name": "مساحتي - لوحة حياتي",
+  "short_name": "مساحتي",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#f4f7f3",
+  "lang": "ar",
+  "dir": "rtl"
+}
